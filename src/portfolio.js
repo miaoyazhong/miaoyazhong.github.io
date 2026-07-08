@@ -23,7 +23,7 @@ const greeting = {
   username: "Miaoya Zhong",
   title: "Hi, I'm Miaoya",
   subTitle: emoji(
-    "I’m currently a Computer Science master’s student at Stanford. Before Stanford, I worked as a STEM teacher and loved inspiring curiosity through hands-on learning. Now, I’m excited to bring that creative energy to computer science and am seeking a summer internship to grow and contribute to real-world projects."
+    "I am a passionate STEAM teacher and love inspiring curiosity through hands-on learning. Now, I am excited to bring creative energy to computer science and contribute to real-world projects."
   ),
   resumeLink:
     " ", // Set to empty to hide the button
@@ -129,8 +129,8 @@ const educationInfo = {
       schoolName: "Stanford University",
       logo: require("./assets/images/stanfordLogo.png"),
       subHeader: "Master of Science in Computer Science",
-      duration: "Expected 2027",
-      desc: "GPA: 4.12/4.0",
+      duration: "2025-2026(Withdrawn)",
+      desc: "GPA: 4.06/4.0",
       // desc2: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
       // descBullets: ["Learn the essential elements of computing theory including logic, proof techniques, combinatorics, algorithm analysis, discrete data models (sets, relations, trees), and finite automata.",
       //   "Gain an understanding of the programming techniques and tools necessary for software engineering, database management, and website development.",
@@ -246,7 +246,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://www.goprogram.fun/home"
+          url: "https://www.goprogram.space/home"
         }
         //  you can add extra buttons here.
       ]
