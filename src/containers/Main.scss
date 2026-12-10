@@ -53,3 +53,27 @@
   background-color: transparent !important;
   backdrop-filter: none;
 }
+
+/* Day mode: pink-purple glow on Research / Projects tabs */
+@keyframes pinkGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 0 6px #ffd3fb,
+      0 0 12px #ffd3fb,
+      0 0 24px #ffd3fb;
+    color: #c03dbb;
+  }
+  50% {
+    text-shadow:
+      0 0 4px #ffd3fb,
+      0 0 18px #ffd3fb,
+      0 0 32px #f5a8ee;
+    color: #a52fa0;
+  }
+}
+.light-mode .research-tab,
+.light-mode .projects-tab {
+  color: #c03dbb;
+  animation: pinkGlow 2.5s infinite alternate;
+}
