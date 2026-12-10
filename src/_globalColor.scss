@@ -3,8 +3,8 @@ Certain colors are used for different and multiply types of elements.
 For greater control over colors visit each components .scss file. */
 
 // button colors
-$buttonColor: #55198b;
-$buttonHover: #8c43ce;
+$buttonColor: #e75a97;
+$buttonHover: #f48fb9;
 $topButtonHover: #000;
 
 // text colors light theme
@@ -19,7 +19,7 @@ $blogCardTitleColor: #262626;
 $textColorDark: #ffffff;
 
 // toggle switch colors
-$toggleCheck: #2196f3;
+$toggleCheck: #8b7cf6;
 $toggleSwitchSliderBG: #ccc;
 
 // githubRepo specific colors
@@ -33,10 +33,19 @@ $githubProfileCardBorder: #6c63ff;
 // light background colors
 $lightBackground1: #fff;
 $lightBackground2: rgb(255, 255, 255);
-$lightBackground3: #f5f2f4;
+$lightBackground3: #fff5f9;
 $blogCardContainerColor: #586069;
-// dark background colors
-$darkBackground: #171c28;
+// dark background colors (night: blue-purple)
+$darkBackground: #4a2a9e;
+$darkBackgroundGradient: linear-gradient(
+  180deg,
+  #000328 0%,
+  hsla(218, 97%, 36%, 1) 45%,
+  hsla(280, 84%, 26%, 1) 100%
+);
+$darkAccent: #ffffff;
+$darkAccentHover: #f3e8ff;
+$darkAccentText: #6a0fa0;
 
 // light theme box shadows
 $lightBoxShadowDark: rgba(0, 0, 0, 0.2);
@@ -60,21 +69,21 @@ $experienceCardBannerLG: linear-gradient(
 // borders
 $progressBarBackground: rgb(243, 239, 239);
 $lightBorder1: rgba(211, 211, 211, 0.397);
-$educationCardBorder: #a9a7f9;
+$educationCardBorder: #f7b6d2;
 
 // hovers
 $achievementCertificateCardHoverDark: rgba(255, 255, 255, 0.2);
 $blogCardHoverSmallColor: rgba(255, 255, 255, 0.8);
-$headerHoverBG: #f4f4f4;
+$headerHoverBG: #fdeaf3;
 $contactDetailHoverTS: #b5b5b5;
 
 // misc backgrounds
-$progressBarSpanBG: #aaa5ff;
+$progressBarSpanBG: #f7a8cb;
 $iconBackground: #333;
 $appHeaderBG: #282c34;
 
 // misc colors
-$skillsColor: #645beb;
+$skillsColor: #e75a97;
 $appLink: #09d3ac;
 
 // social media icons

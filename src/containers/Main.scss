@@ -1,7 +1,46 @@
 @import "../_globalColor";
 
 .dark-mode {
-  background-color: $darkBackground;
+  background: #000328;
+  background-image: $darkBackgroundGradient;
   color: white;
   transition: "0.1s";
+}
+
+/* Night mode: blue-purple accents instead of pink */
+.dark-mode .main-button,
+.dark-mode #topButton {
+  background-color: $darkAccent;
+  border-color: $darkAccent;
+}
+.dark-mode .main-button:hover {
+  background-color: $darkAccentHover;
+  border-color: $darkAccentHover;
+  color: $darkBackground;
+}
+.dark-mode .dark-menu li a:hover {
+  background-color: $darkAccent !important;
+}
+
+/* Only the page wrapper carries the gradient; nested dark-mode elements stay transparent */
+.dark-mode .dark-mode:not(.main-button) {
+  background-color: transparent;
+  background-image: none;
+}
+
+.dark-mode .main-button,
+.dark-mode #topButton {
+  color: $darkAccentText;
+}
+/* Header and cards: translucent so the gradient shows through */
+.dark-mode .dark-menu {
+  background-color: rgba(40, 10, 90, 0.35) !important;
+  backdrop-filter: blur(6px);
+}
+.dark-mode .experience-card-dark {
+  background-color: rgba(30, 10, 80, 0.45);
+}
+.dark-mode ul.dark-menu {
+  background-color: transparent !important;
+  backdrop-filter: none;
 }
