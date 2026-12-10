@@ -1,5 +1,14 @@
 @import "../_globalColor";
 
+/* Day mode: pale blue to light pink gradient */
+.light-mode {
+  background: #f1f9fe;
+  background-image: $lightBackgroundGradient;
+}
+.light-mode .header {
+  background-color: rgba(241, 249, 254, 0.85);
+}
+
 .dark-mode {
   background: #171c28;
   background-image: $darkBackgroundGradient;
