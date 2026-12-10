@@ -23,7 +23,7 @@ const greeting = {
   username: "Miaoya Zhong",
   title: "Hi, I'm Miaoya",
   subTitle: emoji(
-    "I am a passionate STEAM teacher and love inspiring curiosity through hands-on learning. Now, I am excited to bring creative energy to computer science and contribute to real-world projects."
+    "I am a Computer Science & Robotics teacher and curriculum designer who loves inspiring curiosity through hands-on learning. I bring creative energy to computer science education and enjoy building real-world projects with my students."
   ),
   resumeLink:
     " ", // Set to empty to hide the button
@@ -129,7 +129,7 @@ const educationInfo = {
       schoolName: "Stanford University",
       logo: require("./assets/images/stanfordLogo.png"),
       subHeader: "Master of Science in Computer Science",
-      duration: "2025-2026(Withdrawn)",
+      duration: "2025 - 2026 (Withdrawn)",
       desc: "GPA: 4.06/4.0",
       // desc2: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
       // descBullets: ["Learn the essential elements of computing theory including logic, proof techniques, combinatorics, algorithm analysis, discrete data models (sets, relations, trees), and finite automata.",
@@ -192,7 +192,7 @@ const workExperiences = {
       role: "Computer Science Teacher",
       company: "The Quarry Lane School",
       companylogo: require("./assets/images/quarrylaneLogo.png"),
-      date: "Aug 2023 – Present",
+      date: "Aug 2023 – Jun 2025",
       desc: "Teach AP CSP and middle school computer science",
       descBullets: [
         "Design and develop individualized AP CSP and middle school computer science curriculum for Grade 7-12 students, fostering computational thinking, interest in Computer Science, and a strong foundation in programming.",
